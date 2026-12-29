@@ -1,0 +1,6 @@
+{
+  "name": "Shadow Voter",
+  "description": "Bangladesh voter information lookup with 16-database aggregation, manifest verification, diagnostics, offline caching, family lookup, and PNG voter slip export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

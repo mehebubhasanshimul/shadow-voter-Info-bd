@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Shadow Voter</string>
+    <string name="topbar_title">SHADOW VOTER INFORMATION</string>
+    <string name="pro_badge">PRO ২০২৭</string>
+    <string name="brand_pill">SHADOW VOTER INFORMATION</string>
+    <string name="hero_subtitle">১৬টি ডাটাবেজ সাপোর্ট • ২০২৭ সুপার ফাস্ট অনুসন্ধান ও স্লিপ</string>
+    <string name="filter_panel_title">অনুসন্ধান ফিল্টার প্যানেল</string>
+    <string name="search_button">অনুসন্ধান করুন</string>
+    <string name="reset_button">রিসেট</string>
+    <string name="footer_text">তথ্যসূত্র: চূড়ান্ত ভোটার তালিকা ২০২৭-১১-২৪ | SHADOW VOTER INFORMATION</string>
+</resources>
